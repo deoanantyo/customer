@@ -6,10 +6,10 @@ services:
     dockerfilePath: Dockerfile
     envVars:
       - key: DB_URL
-        value: <your-database-url>
+        value: ${DB_URL}
       - key: DB_USERNAME
-        value: <your-database-username>
+        value: ${DB_USERNAME}
       - key: DB_PASSWORD
-        value: <your-database-password>
+        value: ${DB_PASSWORD}
     healthCheckPath: /actuator/health
     autoDeploy: true
