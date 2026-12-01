@@ -1,0 +1,5 @@
+test\customer\model\entity\Users.class
+test\customer\CustomerApplication.class
+test\customer\repository\UsersRepository.class
+test\customer\service\UsersService.class
+test\customer\controller\UserController.class
