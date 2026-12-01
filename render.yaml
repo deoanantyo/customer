@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: customer-service
+    env: docker
+    plan: free
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: DB_URL
+        value: <your-database-url>
+      - key: DB_USERNAME
+        value: <your-database-username>
+      - key: DB_PASSWORD
+        value: <your-database-password>
+    healthCheckPath: /actuator/health
+    autoDeploy: true
